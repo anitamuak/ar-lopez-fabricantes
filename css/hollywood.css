@@ -1,0 +1,97 @@
+body{
+    background:linear-gradient(135deg, #ffffff, #f3ede6);
+}
+
+/* CONTENEDOR */
+.productoInfo{
+    background:linear-gradient(145deg, #ffffff, #fff9f5);
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.08);
+    border:1px solid #e8d6bd;
+}
+
+/* BOTON VOLVER */
+.btnVolver{
+    display:inline-block;
+    background:#f3ede6;
+    color:#6b5e55;
+    padding:10px 18px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btnVolver:hover{
+    background:#d4af7f;
+    color:white;
+}
+
+/* IMAGENES */
+.carousel-item img{
+    height:350px;
+    object-fit:contain;
+    background:#fffaf7;
+    border-radius:20px;
+    padding:10px;
+
+    /* ✨ efecto glow suave */
+    box-shadow:0 0 20px rgba(255, 220, 180, 0.4);
+}
+
+/* TEXTO */
+.infoProducto h2{
+    color:#5a2e1f;
+    font-weight:bold;
+}
+
+.calificacion{
+    margin:10px 0;
+    color:#d4af7f;
+}
+
+.descripcion{
+    color:#555;
+    line-height:1.7;
+}
+
+/* LISTA */
+.usos ul{
+    padding-left:18px;
+    color:#555;
+}
+
+/* PERSONALIZADO */
+.personalizado{
+    background:#fffaf5;
+    padding:12px;
+    border-radius:12px;
+    border-left:4px solid #d4af7f;
+    font-style:italic;
+}
+
+/* BOTON */
+.btnComprar{
+    background:linear-gradient(135deg, #e8d6bd, #d4af7f);
+    color:#5a2e1f;
+    border:none;
+    padding:12px 20px;
+    border-radius:12px;
+    font-weight:bold;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(212,175,127,0.3);
+}
+
+.btnComprar:hover{
+    background:#5a2e1f;
+    color:white;
+    transform:translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+    .carousel-item img{
+        height:250px;
+    }
+}
