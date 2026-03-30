@@ -388,3 +388,27 @@ body{
     color:#5a2e1f;
     font-weight:bold;
 }
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:26px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    z-index:1000;
+    transition:0.3s;
+}
+
+/* HOVER 🔥 */
+.whatsapp:hover{
+    transform:scale(1.1);
+    background:#1ebe5d;
+}

@@ -9,25 +9,26 @@ body{
     color:#5a2e1f;
     margin-bottom:25px;
     font-weight:bold;
-    font-size:30px;
+    font-size:28px;
 }
 
 /* ===== CATEGORÍAS ===== */
 .categorias{
     display:flex;
     justify-content:center;
-    gap:12px;
+    gap:10px;
     flex-wrap:wrap;
-    margin-bottom:30px;
+    margin-bottom:25px;
 }
 
 .btnCat{
     background:#f3ede6;
     border:1px solid #e8d6bd;
-    padding:8px 18px;
-    border-radius:25px;
+    padding:6px 14px;
+    border-radius:20px;
     cursor:pointer;
     transition:0.3s;
+    font-size:14px;
 }
 
 .btnCat:hover{
@@ -40,72 +41,55 @@ body{
     color:white;
 }
 
-/* ===== GRID ===== */
+/* ===== GRID FINO 🔥 */
 .productosGrid{
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:25px;
-    padding:25px;
-    background:#ffffffcc;
-    border-radius:25px;
-    backdrop-filter:blur(10px);
-    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));
+    gap:18px;
 }
 
 /* ===== TARJETAS ===== */
-.producto{
-    width:220px;
-}
-
 .cardProducto{
-    background:linear-gradient(145deg, #ffffff, #f8f6f2);
-    border-radius:20px;
-    padding:15px;
+    background:white;
+    border-radius:18px;
+    padding:10px;
     text-align:center;
-    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    box-shadow:0 6px 18px rgba(0,0,0,0.07);
     transition:0.3s;
-    border:1px solid #eee;
 }
 
 .cardProducto:hover{
-    transform:translateY(-8px) scale(1.03);
+    transform:translateY(-5px);
 }
 
-/* ===== IMAGEN ===== */
+/* ===== IMAGEN PERFECTA 👀 */
 .cardProducto img{
     width:100%;
-    aspect-ratio:1/1;
-    object-fit:contain;
-    background:#f9f6f2;
-    padding:12px;
-    border-radius:15px;
-    border:1px solid #eee;
-    transition:0.3s;
-}
-
-.cardProducto:hover img{
-    transform:scale(1.08);
+    height:160px; /* 🔥 clave */
+    object-fit:cover;
+    border-radius:12px;
 }
 
 /* ===== TEXTO ===== */
 .cardProducto h4{
-    margin-top:12px;
+    margin-top:10px;
     color:#5a2e1f;
-    font-size:18px;
+    font-size:15px;
     font-weight:bold;
 }
 
 /* ===== BOTÓN ===== */
 .cardProducto button{
-    margin-top:10px;
+    margin-top:8px;
+    width:100%;
     background:linear-gradient(135deg, #d4af7f, #e8d6bd);
     color:#5a2e1f;
     border:none;
-    padding:8px 16px;
-    border-radius:12px;
-    transition:0.3s;
+    padding:8px;
+    border-radius:10px;
     font-weight:bold;
+    font-size:13px;
+    transition:0.3s;
 }
 
 .cardProducto button:hover{
@@ -113,9 +97,19 @@ body{
     color:white;
 }
 
-/* ===== RESPONSIVE ===== */
+/* ===== RESPONSIVE PERFECTO 📱 */
 @media (max-width:768px){
-    .producto{
-        width:45%;
+
+    .productosGrid{
+        grid-template-columns:repeat(2,1fr); /* 🔥 2 por fila */
     }
+
+    .cardProducto img{
+        height:140px; /* 🔥 no gigante */
+    }
+
+    .cardProducto h4{
+        font-size:14px;
+    }
+
 }
